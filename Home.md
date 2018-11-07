@@ -1,0 +1,1 @@
+01. Napravljen skelet i dodate osnovne funkcije iscrtavanja i kretanja.
