@@ -1,1 +1,2 @@
 01. Napravljen skelet i dodate osnovne funkcije iscrtavanja i kretanja.
+02. Dodato osvetljenje, kretanje, random generisane prepreke. Potrebno je: podesiti parametre, nacrtati raketu, napraviti ogranicenje kretanja i napraviti ogranicenje prostora gde se generisu prepreke.
