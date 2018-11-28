@@ -1,1 +1,1 @@
-1. Napravljen skelet i dodate osnovne funkcije iscrtavanja i kretanja.
+Napravljen skelet i dodate osnovne funkcije iscrtavanja i kretanja.
