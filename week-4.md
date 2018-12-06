@@ -1,6 +1,6 @@
 - Ubacena je pocetna animacija. Kamera se udaljava od cilja i ide ka pocetku igre.
 - Popravljeni su razni parametri (treba jos dorade). 
-- Napravljen je grad koji prestavlja cilj i kraj nivoa:
+- Napravljen je grad koji predstavlja cilj i kraj nivoa:
 
 ***
 ![](https://github.com/MATF-RG18/RG22-nukleus/blob/master/Screenshots/4.1.png?raw=true)
